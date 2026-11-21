@@ -1,4 +1,4 @@
-///Dropbox/local-server/INDOCHINA/indochina_master
+///Dropbox/local-server/ZHONG_GUÓ/zhong_guo_master
 var imageUrl;
 var latuser;
 var lonuser;
@@ -140,20 +140,11 @@ map.fitBounds(polylineVolta.getBounds());
               //const speed = posicao.speed.toString();
               //const heading = posicao.heading.toString();
               accuracy = posicao.accuracy;
-              // L.marker(latlonuser).addTo(map).bindPopup("Você está Aqui!<br>Latitude: " +latuser+"<br> Longitude: "+ lonuser).openPopup();
-              //L.circle(latlonuser, accuracy).addTo(map);
+              L.marker(latlonuser).addTo(map).bindPopup("Você está Aqui!<br>Latitude: " +latuser+"<br> Longitude: "+ lonuser).openPopup();
+              L.circle(latlonuser, accuracy).addTo(map);
               map.setView(latlonuser, 4); // ([latuser, lonuser], zoom)
             });
-             } else {  
-             localizacao = true; 
-              latuser = 21.0245; 
-              lonuser = 105.84117;
-              lattxt = latuser.toString();
-              lontxt = lonuser.toString();
-              latlonuser = [21.0245, 105.84117]; //Hanoi
-              map.setView(latlonuser, 4); // ([latuser, lonuser], zoom)
-              console.log(latuser,lonuser,latlonuser);
-             } 
+  }  //if(geolocation)
   console.log("115-just outside anonymous",latuser,lonuser,latlonuser);
 
   
@@ -176,7 +167,7 @@ map.fitBounds(polylineVolta.getBounds());
 // HANOI - só o pino, sem foto no ícone
 L.marker(latlngsIda[3]).addTo(map)
   .bindPopup(
-    '<b>HANOI</b><br>' +
+    '<b>HANOI(VIETENAM)</b><br>' +
     'dia 11/11 6:55 Imigração<br>' +
     '<img src="hanoi-regina-mercia.jpeg" width="150" style="margin-top:5px">'
   );
@@ -198,59 +189,34 @@ L.marker(latlngsIda[5]).addTo(map)
     '<img src="Notre_dame_saigon_wikipedia.jpg" width="150">'
   );
    
-// L.marker([25.0813, 55.1738], {icon: hotelTryp}).addTo(map)
-//   .bindPopup('Hotel Tryp')
- //  .addTo(map);   
     
  //Siem Reap
   L.marker(latlngsIda[6]).addTo(map)
-    .bindPopup('Siem Reap<BR> 19/11 ')
-    .openPopup(); 
-   //Sri Marianman
-      //var imageUrl = './sri_Marianman.jpg',
-    //imageBounds = [ [1.359167, 103.989441], [5,109]];
-//L.imageOverlay(imageUrl, imageBounds).addTo(map); 
-
+    .bindPopup('Siem Reap (CAMBODIA) <BR> 18-20/11 <br>' + 
+        '<img src="regina-saigon.jpeg" width="150">'
+  );
+  
 //Ban Kok
   L.marker(latlngsIda[7]).addTo(map)
-    .bindPopup('Ban kok <BR> 22/1')
+    .bindPopup('Bangkok (TAILÂNDIA) DIAS 21-23/11 <BR> ')
     .openPopup();
-   //Beijing Summer Palace
-     // var imageUrl = './Summer-Palace-Beijing-728x410.jpg',
-   // imageBounds = [ [40.072498,116.597504], [43,121]];
-//L.imageOverlay(imageUrl, imageBounds).addTo(map);     
 
   //Chiang Mai
   L.marker(latlngsIda[8]).addTo(map)
-    .bindPopup('Chiang Mai<BR> 25/11')
+    .bindPopup('Chiang Mai(TAILÂNDIA)<BR> 24-25/11')
     .openPopup();
-      //Xian Terra cota warriors
-      //var imageUrl = './guerreiros_de_terra_cota.png',
-   // imageBounds = [ [34.274342, 108.889191], [35.5,113]];
-//L.imageOverlay(imageUrl, imageBounds).addTo(map);     
-
 
   // Kuala Lumpur
 
   L.marker(latlngsIda[9]).addTo(map)
-    .bindPopup('Kuala Lampur : 29/11')
+    .bindPopup('Kuala Lampur(MALÁSIA) : 26-28/11')
     .openPopup();
-     //shanghai_jardim_Yu
-     // var imageUrl = './shanghai_jardim_Yu_540 × 312.jpg',
-    //imageBounds = [ [31.22222, 121.45806], [33.5,125.5]];
-//L.imageOverlay(imageUrl, imageBounds).addTo(map); 
     
   // Doha
 
   L.marker(latlngsIda[10]).addTo(map)
-    .bindPopup('Doha: 30/11, dia 01/12 volta ao Brasil')
-    .openPopup();
-    
-//  map.on('click', function(ev) {
-    //alert(ev.latlng); // ev is an event object (MouseEvent in this case)
-             // map.setView(ev.latlng, 4); // ([latuser, lonuser], zoom)
- //  });
-  
+    .bindPopup('Doha (QATAR): 29-30/11, dia 01/12 volta ao Brasil')
+    .openPopup();  
 } //setup
 
 //Colocar natal e são gonçalo na linha de ida e volta.
