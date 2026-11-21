@@ -192,7 +192,7 @@ L.marker(latlngsIda[5]).addTo(map)
     
  //Siem Reap
   L.marker(latlngsIda[6]).addTo(map)
-    .bindPopup('Siem Reap (CAMBODIA) <BR> 18-20/11 <br>' + 
+    .bindPopup('Siem Reap (CAMBOJA) <BR> 18-20/11 <br>' + 
         '<img src="regina-saigon.jpeg" width="150">'
   );
   
