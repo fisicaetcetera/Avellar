@@ -142,7 +142,7 @@ map.fitBounds(polylineVolta.getBounds());
               accuracy = posicao.accuracy;
               L.marker(latlonuser).addTo(map).bindPopup("Você está Aqui!<br>Latitude: " +latuser+"<br> Longitude: "+ lonuser).openPopup();
               L.circle(latlonuser, accuracy).addTo(map);
-              map.setView(latlonuser, 4); // ([latuser, lonuser], zoom)
+              map.setView(latlonuser, 3); // ([latuser, lonuser], zoom)
             });
   }  //if(geolocation)
   console.log("115-just outside anonymous",latuser,lonuser,latlonuser);
@@ -167,18 +167,18 @@ map.fitBounds(polylineVolta.getBounds());
 // HANOI - só o pino, sem foto no ícone
 L.marker(latlngsIda[3]).addTo(map)
   .bindPopup(
-    '<b>HANOI(VIETENAM)</b><br>' +
+    '<b>HANOI(VIETNAM)</b><br>' +
     'dia 11/11 6:55 Imigração<br>' +
-    '<img src="hanoi-regina-mercia.jpeg" width="150" style="margin-top:5px">'
+    '<img src="hanoi-regina-mercia.jpeg" width="200" style="margin-top:5px">'
   );
   
   
   // DA NANG
  L.marker(latlngsIda[4]).addTo(map)
   .bindPopup(
-    '<b>DA NANG/HO IAN</b><br>' +
+    '<b>DA NANG/HO IAN (VIETNAM)</b><br>' +
     'Dia 16/11) <br>' +
-    '<img src="hoIan-regina.jpeg" width="150">'
+    '<img src="hoIan-regina.jpeg" width="500">'
   );
    
    // HO CHI MINH
@@ -186,25 +186,37 @@ L.marker(latlngsIda[5]).addTo(map)
   .bindPopup(
     '<b>HO CHI MINH (SAIGON)</b><br>' +
     'Dia 16/11) <br>' +
-    '<img src="Notre_dame_saigon_wikipedia.jpg" width="150">'
+    '<img src="Notre_dame_saigon_wikipedia.jpg" width="300">'
   );
    
     
  //Siem Reap
   L.marker(latlngsIda[6]).addTo(map)
     .bindPopup('Siem Reap (CAMBOJA) <BR> 18-20/11 <br>' + 
-        '<img src="regina-saigon.jpeg" width="150">'
+        '<img src="regina-saigon.jpeg" width="200">'
   );
-  
-//Ban Kok
-  L.marker(latlngsIda[7]).addTo(map)
-    .bindPopup('Bangkok (TAILÂNDIA) DIAS 21-23/11 <BR> ')
-    .openPopup();
+    
+   // BANG KOK
+L.marker(latlngsIda[7]).addTo(map)
+  .bindPopup(
+    '<b>BANG KOK (TAILÂNDIA)<br>' +
+    'DIAS 21-23/11) <br>' +
+    '<img src="BangKok.jpg" width="500">'
+  );
 
   //Chiang Mai
   L.marker(latlngsIda[8]).addTo(map)
     .bindPopup('Chiang Mai(TAILÂNDIA)<BR> 24-25/11')
     .openPopup();
+    
+     // CHIANG MAI(TAILÂNDIA)
+L.marker(latlngsIda[8]).addTo(map)
+  .bindPopup(
+    '<b> CHIANG MAI (TAILÂNDIA)<br>' +
+    'DIAS 24-25/11) <br>' +
+    '<img src="chiang-mai-lanterns.avif" width="500">'
+  );
+  
 
   // Kuala Lumpur
 
