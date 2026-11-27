@@ -23,13 +23,7 @@ var hanoi = L.icon({
   iconAnchor: [0,190], // point of the icon which will correspond to marker's location
   popupAnchor: [0, 0] // point from which the popup should open relative to the iconAnchor
 })
-var hotelTryp = L.icon({
-  iconUrl: 'TRYP_DUBAI.jpg',
-  iconSize: [36,50], // size of the icon
-  shadowSize: [20, 95], // size of the shadow
-  iconAnchor: [18,50], // point of the icon which will correspond to marker's location
-  popupAnchor: [0, 0] // point from which the popup should open relative to the iconAnchor
-})
+
 function setup() {
 
   noCanvas();
@@ -203,17 +197,15 @@ L.marker(latlngsIda[7]).addTo(map)
     'DIAS 21-23/11) <br>' +
     '<img src="BangKok.jpg" width="500">'
   );
-
-  //Chiang Mai
-  L.marker(latlngsIda[8]).addTo(map)
-    .bindPopup('Chiang Mai(TAILÂNDIA)<BR> 24-25/11')
-    .openPopup();
     
      // CHIANG MAI(TAILÂNDIA)
 L.marker(latlngsIda[8]).addTo(map)
   .bindPopup(
     '<b> CHIANG MAI (TAILÂNDIA)<br>' +
-    'DIAS 24-25/11) <br>' +
+    'DIAS 24-25/11 <br>' + 
+' 26/11 - Chiang Rai -> Kuala Lumpur '+  
+'14:00 saída de Chiang Mai  FD 3202-887, Natal:  04:00 do dia 26/11 ' +
+ '20:10 chegada em Kuala Lumpur  | Natal:  09:10 do dia 26/11' +
     '<img src="chiang-mai-lanterns.avif" width="500">'
   );
   
@@ -223,6 +215,13 @@ L.marker(latlngsIda[8]).addTo(map)
   L.marker(latlngsIda[9]).addTo(map)
     .bindPopup('Kuala Lampur(MALÁSIA) : 26-28/11')
     .openPopup();
+    
+L.marker(latlngsIda[9]).addTo(map)
+  .bindPopup(
+    '<b> KUALA LUMPUR (MALÁSIA)<br>' +
+    'DIAS 26-28/11 <br>' + 
+    '<img src="Regina.malasia.torres.gemeas.20261127.jpg" width="300">'
+  );
     
   // Doha
 
